@@ -1,0 +1,97 @@
+/* ---- Icon enhancements for project cards (add to the end of your CSS) ---- */
+
+.project-image-box { position: relative; }
+
+/* Category badge (top-left of image) */
+.project-type-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(15, 15, 25, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Floating circular icon (bottom-right of image, overlaps body) */
+.project-icon-circle {
+  position: absolute;
+  right: 18px;
+  bottom: -22px;
+  z-index: 4;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  color: #fff;
+  background: linear-gradient(135deg, #6c63ff, #00c6ff);
+  border-radius: 50%;
+  border: 3px solid var(--card-bg, #12121c);
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.45);
+  transition: transform 0.35s ease;
+}
+.project-card:hover .project-icon-circle { transform: rotate(-8deg) scale(1.12); }
+
+/* Make sure the image box doesn't clip the overlapping circle */
+.project-image-box { overflow: visible; }
+.project-image-box .project-thumb { border-radius: inherit; }
+.project-body { padding-top: 34px; }
+
+/* Tags with icons */
+.project-tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.project-tags span i { font-size: 0.95rem; }
+.project-tags span i.fa-solid { color: #8f94ff; }
+
+/* Feature list with icons */
+.project-features {
+  list-style: none;
+  margin: 14px 0 18px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.project-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+.project-features li i {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  color: #8f94ff;
+  background: rgba(108, 99, 255, 0.14);
+  border-radius: 8px;
+  transition: background 0.3s, color 0.3s;
+}
+.project-card:hover .project-features li i {
+  background: linear-gradient(135deg, #6c63ff, #00c6ff);
+  color: #fff;
+}
+
+/* Button icons */
+.btn-demo i, .btn-video i { margin-right: 6px; transition: transform 0.25s ease; }
+.btn-demo:hover i { transform: translate(2px, -2px); }
+.btn-video:hover i { transform: scale(1.2); }
+.btn-video i { color: #ff4d4d; }
+.btn-github i { transition: transform 0.25s ease; }
+.btn-github:hover i { transform: rotate(360deg) scale(1.1); transition-duration: 0.6s; }
