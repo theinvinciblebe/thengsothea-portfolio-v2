@@ -20,8 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
       "nav.guestbook": "Guestbook",
       "nav.contact": "Contact",
 
-      "welcome.title": "Welcome to my <span class=\"text-cyan\">Portfolio</span> website",
-      "welcome.subtitle": "Full Stack Web Developer & Laravel Specialist based in Cambodia",
+      "welcome.title": "Welcome to My <span class=\"text-cyan\">Portfolio</span>",
+      "welcome.subtitle": "Full-Stack Web Developer & Laravel Specialist • Phnom Penh, Cambodia",
       "welcome.enter": "Enter Portfolio",
       "welcome.hint": "Press <kbd>Enter</kbd> or click to explore",
 
@@ -149,8 +149,8 @@ document.addEventListener('DOMContentLoaded', () => {
       "nav.guestbook": "សៀវភៅភ្ញៀវ",
       "nav.contact": "ទំនាក់ទំនង",
 
-      "welcome.title": "សូមស្វាគមន៍មកកាន់គេហទំព័រ <span class=\"text-cyan\">Portfolio</span> របស់ខ្ញុំ",
-      "welcome.subtitle": "អ្នកបង្កើតគេហទំព័រ Full Stack & អ្នកឯកទេស Laravel នៅកម្ពុជា",
+      "welcome.title": "សូមស្វាគមន៍មកកាន់ <span class=\"text-cyan\">Portfolio</span> របស់ខ្ញុំ",
+      "welcome.subtitle": "អ្នកអភិវឌ្ឍគេហទំព័រ Full-Stack & អ្នកឯកទេស Laravel • ភ្នំពេញ កម្ពុជា",
       "welcome.enter": "ចូលមើល Portfolio",
       "welcome.hint": "ចុច <kbd>Enter</kbd> ឬចុចប៊ូតុងដើម្បីរុករក",
 
