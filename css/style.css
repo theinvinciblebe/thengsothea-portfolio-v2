@@ -2003,25 +2003,55 @@ body.dark-theme .dark-icon {
   }
 }
 
-/* Light Theme Overrides for Orbit System */
-body.light-theme .orbit-badge {
-  background: #ffffff;
-  border-color: rgba(6, 182, 212, 0.65);
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08), 0 0 15px rgba(6, 182, 212, 0.2);
+/* Light Theme Overrides for Orbit System (Template-Aware) */
+body.light-theme .orbit-badge,
+[data-theme="light"] .orbit-badge {
+  background: var(--bg-card);
+  border-color: var(--border-hover);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08), 0 0 14px var(--accent-cyan-glow);
 }
 
-body.light-theme .badge-label {
-  color: #0f172a;
+body.light-theme .badge-label,
+[data-theme="light"] .badge-label {
+  color: var(--text-primary);
 }
 
-body.light-theme .orbit-center-disc {
-  background: radial-gradient(circle at center, #ffffff 0%, #f1f5f9 100%);
-  border-color: #06b6d4;
-  box-shadow: 0 0 45px rgba(6, 182, 212, 0.28), inset 0 0 25px rgba(6, 182, 212, 0.12);
+body.light-theme .orbit-center-disc,
+[data-theme="light"] .orbit-center-disc {
+  background: var(--orbit-center-bg);
+  border-color: var(--orbit-center-border);
+  box-shadow: 0 0 40px var(--orbit-center-glow), inset 0 0 22px var(--orbit-center-glow);
 }
 
-body.light-theme .orbit-center-name {
-  color: #0f172a;
+body.light-theme .orbit-center-name,
+[data-theme="light"] .orbit-center-name {
+  color: var(--orbit-center-text);
+}
+
+body.light-theme .orbit-center-role,
+[data-theme="light"] .orbit-center-role {
+  color: var(--orbit-center-role);
+}
+
+body.light-theme[data-template="forest"] .orbit-center-disc .center-icon-box,
+[data-theme="light"][data-template="forest"] .orbit-center-disc .center-icon-box {
+  background: rgba(255, 251, 218, 0.14);
+  border-color: rgba(255, 251, 218, 0.35);
+}
+
+body.light-theme[data-template="forest"] .orbit-center-disc .center-icon-box i,
+[data-theme="light"][data-template="forest"] .orbit-center-disc .center-icon-box i {
+  color: #fffbda;
+}
+
+body.light-theme[data-template="forest"] .orbit-center-disc:hover .center-icon-box,
+[data-theme="light"][data-template="forest"] .orbit-center-disc:hover .center-icon-box {
+  background: #fffbda;
+}
+
+body.light-theme[data-template="forest"] .orbit-center-disc:hover .center-icon-box i,
+[data-theme="light"][data-template="forest"] .orbit-center-disc:hover .center-icon-box i {
+  color: #00371c;
 }
 
 
@@ -2354,7 +2384,7 @@ body.light-theme .orbit-center-name {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1rem;
   mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
   -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
 }
